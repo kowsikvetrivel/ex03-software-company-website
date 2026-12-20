@@ -13,5 +13,7 @@ To run it, open `index.html` in a browser.
 
 InsightX Techs is a made-up company. Office photo from [Unsplash](https://unsplash.com/).
 
+**Lab record:** [Ex03_Software_Company_Website.pdf](Ex03_Software_Company_Website.pdf)
+
 ---
 25ITC11 Web Frameworks lab, Experiment 3
